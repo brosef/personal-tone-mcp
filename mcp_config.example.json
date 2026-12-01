@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "personal-tone": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "personal_tone_mcp.server",
+        "--tone-memory-dir",
+        "/path/to/user/tone-memory"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/personal-tone-mcp"
+      }
+    }
+  }
+}
